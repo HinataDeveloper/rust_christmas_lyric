@@ -1,2 +1,2 @@
-# rust_christmas_lyric
+# Rust Christmas Lyric
 Print the poem The Twelve Days of Christmas 
